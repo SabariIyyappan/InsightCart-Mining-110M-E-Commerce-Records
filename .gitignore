@@ -1,0 +1,28 @@
+# Claude instructions (project-local)
+CLAUDE.md
+
+# Python virtual environment
+.venv/
+
+# Raw and processed data (too large for git)
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS metadata
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+
+# Secrets / env
+.env
+*.env
